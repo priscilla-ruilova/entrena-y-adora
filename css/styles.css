@@ -1,0 +1,1240 @@
+*{
+    box-sizing: border-box;
+    /* margin: 0; */
+}
+
+/* 
+========================================================
+HEADER
+========================================================
+*/
+h1, h3{
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+}
+h2{
+    font-size: 3.5rem;
+    color: rgb(201,20,80);
+}
+p, ul, li{
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+header{
+    background: rgb(201,20,80);
+    color:white;
+    display: flex;
+    flex-direction: column;
+
+} 
+.top-most {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    padding: 0.75rem 1rem;
+    margin: 0;
+}
+
+.top-most p{
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.3rem;
+    
+}
+/* .header-list{
+    background: white;
+    color:black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+} */
+.header-list img{
+    max-height:7rem;
+    max-width: 9rem;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+li{
+    display: inline; 
+    padding: 8px;
+    text-align:right;
+    font-size: 0.9rem;
+}
+.header-list {
+    background: white;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 2rem;
+}
+
+.header-list ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+}
+
+.header-list li {
+    padding: 8px;
+}
+
+.navLinks{
+    color: #4B403D;
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 1rem;
+}
+a:hover{
+    color: rgb(201,20,80);
+}
+/* 
+========================================================
+MAIN
+========================================================
+*/
+main{
+    background-image: linear-gradient(45deg,rgba(255, 250, 253, 0.5), rgba(255, 196, 222, 0.5)), url('photos/fotoStudio.jpeg');
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+   
+    display: flex;
+    flex-direction: row;
+    gap:10%;
+}
+.main-left{
+    display: flex;
+    flex-direction: column;
+    /* The element must have a transparent background color */
+    background-color: rgba(255, 255, 255, 0.3); 
+  
+    /* Apply the blur effect to the background area */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+    /* styling and clamp for responsiveness */
+    padding: 3rem;
+    border-radius: 8px;
+    width: 30%;
+    min-width: 0;
+    margin-left: 2.5rem;
+    padding: clamp(1.25rem, 3vw, 3rem);
+}
+.main-left h1{
+    color: rgb(201,20,80);
+    margin-top: 1.8rem;
+    text-align: center;
+   /* responsive design */
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    max-width: 100%;
+    overflow-wrap: break-word;
+    text-align: center;
+
+}
+.main-left p{
+    font-size: 1.8rem;
+    text-align: center;
+}
+#mainFirst{
+    margin-top: 3rem;
+    margin-bottom: 0;
+    font-family:  "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 1.8rem;
+    color: rgba(0, 0, 0, 0.477)
+}
+
+/* .main-right{
+    background-image: linear-gradient(45deg,rgba(255, 250, 253, 0.5), rgba(255, 196, 222, 0.5)), url('photos/yogaStudio.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    width: 70%;
+} */
+
+/* 
+========================================================
+WHAT IS ENTRENA Y ADORA?
+========================================================
+*/
+.whatContainer{
+    background: rgb(255,250,242);
+    padding-left: 2rem;
+    padding-bottom: 3rem;
+}
+.what{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.8rem;
+}
+.whatContainer h2{
+    margin: 0;
+    padding-top: 3rem;
+    color: rgb(201,20,80);
+    font-size: 3.5rem;
+}
+.whatLast{
+    text-align: center;
+    width: 60%;
+    margin: 3rem auto;
+    margin-bottom: 1rem;
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 1.8rem;
+    color: rgba(0, 0, 0, 0.477);
+}
+/* 
+========================================================
+ABOUT ME - SOBRE MI 
+========================================================
+*/
+.whoContainer{
+    background-color: rgb(201,20,80);
+    display: flex;
+    flex-direction: row;
+    color: white;
+    gap: 3rem;
+    min-height: 500px;
+}
+.whoContainer h2{
+    color: white;
+    margin: 0;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+}
+.whoLeft{
+    padding-left: 2rem;
+    margin: 2rem auto;
+    font-size: 1.4rem;
+    width: calc(45% - 1.5rem);
+}
+.whoLeft p{
+    padding-left: 2rem;
+}
+/* .whoRight{
+    background-image: url('photos/IMG_0177.jpeg');
+    background-size: contain;
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+    width: 70%;
+} */
+ .whoRight{
+    width: calc(55% - 1.5rem); 
+    display: flex;          /* remove padding so the image touches the edges */
+    padding: 0;
+}
+
+.whoRight img{
+    flex-grow: 1; /*forces image to take up entire space*/
+    width: 100%;
+    height: 100%;             /* stretch to fill the whole box */
+    object-fit: cover;        /* crop the overflow instead of distorting */
+    padding: 0;       /* removes the inline gap under the image */
+}
+/* .whoRight{
+    display: flex;
+    width: 50%;
+    height: 100%;
+    border: 10px black solid;
+    overflow: hidden;
+}
+.whoRight img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+} */
+
+/* 
+========================================================
+CLASSES
+========================================================
+*/
+
+/* Color palette */
+:root {
+  --brand-pink: #C91450;
+  --soft-pink: #FAD5E8;
+  --light-pink: #FFF3F8;
+  --khaki: #D8D2B8;
+  --dark-text: #4B403D;
+  --white: #FFFCFD;
+}
+
+/* Section background */
+.classes-section {
+  background-color: rgb(226,197,191);
+  padding: 2rem;
+  /* padding: 60px 6%; */
+  text-align: center;
+}
+
+.section-intro {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: var(--brand-pink);
+  margin: 2rem;
+  /* margin-bottom: 2rem; */
+}
+
+/* Cards layout */
+.classes {
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Individual cards */
+.class-card {
+  position: relative;
+  background-color: var(--white);
+  border: 1px solid rgba(201, 20, 80, 0.15);
+  border-radius: 0.5rem;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.class-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(80, 50, 50, 0.10);
+}
+
+/* Package number */
+.class-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.9rem;
+  color: var(--brand-pink);
+  opacity: 0.6;
+  margin-bottom: 12px;
+}
+
+/* Card headings */
+.class-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brand-pink);
+  font-size: 1.6rem;
+  margin: 0 0 15px;
+}
+
+/* Description */
+.class-description {
+  font-family: 'Lato', sans-serif;
+  color: var(--dark-text);
+  font-size: 1rem;
+  line-height: 1.7;
+  min-height: 85px;
+}
+
+/* Pricing */
+.class-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--brand-pink);
+  margin: 15px 0 5px;
+}
+
+.class-price span {
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+/* Small note */
+.class-note {
+  font-family: 'Lato', sans-serif;
+  font-size: 0.85rem;
+  color: #81766D;
+  margin-bottom: 10px;
+}
+
+/* Featured package */
+.featured {
+  background-color: var(--light-pink);
+  border: 2px solid var(--brand-pink);
+  transform: scale(1.04);
+}
+
+.featured:hover {
+  transform: scale(1.04) translateY(-8px);
+}
+
+.popular-tag {
+  position: absolute;
+  top: -14px;
+  background-color: var(--brand-pink);
+  color: white;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.8rem;
+  padding: 7px 16px;
+  border-radius: 0.5rem;
+}
+
+/* Instagram button */
+.class-button {
+  display: inline-block;
+  background-color: var(--brand-pink);
+  color: white;
+  text-decoration: none;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.9rem;
+  padding: 13px 22px;
+  border-radius: 30px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.class-button:hover {
+  background-color: rgb(226, 197, 191);
+  transform: scale(1.05);
+}
+
+/* 
+======================================================================================
+TESTIMONIALS CAROUSEL
+======================================================================================
+*/
+.testimonials {
+    background-color: rgb(255, 250, 242);
+    padding: 5rem auto;
+    text-align: center;
+    overflow: hidden;
+}
+
+.testimonials h1 {
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 3.5rem;
+    color: rgb(201, 20, 80);
+    margin: 0 0 3rem;
+    padding-top: 5rem;
+}
+
+/* Carousel container */
+
+.carousel {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 1rem 0 2rem;
+}
+
+/* Individual testimonial */
+
+.carousel blockquote {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    background-color: white;
+    border: 1px solid rgba(201, 20, 80, 0.12);
+    border-radius: 16px;
+    padding: 3rem 4rem;
+    margin: 0;
+    box-shadow: 0 8px 25px rgba(80, 50, 50, 0.07);
+    position: relative;
+}
+
+/* Decorative quotation mark */
+
+.carousel blockquote::before {
+    content: "“";
+    font-family: "Playfair Display", serif;
+    font-size: 6rem;
+    color: rgb(201, 20, 80);
+    opacity: 0.3;
+    position: absolute;
+    top: 0.5rem;
+    left: 2rem;
+    line-height: 1;
+}
+
+/* Testimonial text */
+
+.carousel blockquote p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.9;
+    color: rgb(75, 64, 61);
+    margin-bottom: 2rem;
+}
+
+/* Customer name */
+
+.carousel blockquote cite {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    font-weight: bold;
+    font-style: normal;
+    color: rgb(201, 20, 80);
+}
+
+/*
+=====================================================================================
+   WHAT TO BRING
+===================================================================================== 
+*/
+
+.bring-section {
+    background-color: rgb(226, 197, 191);
+    padding: 5rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+/* Intro text */
+
+.bring-intro {
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    /* font-style: italic; */
+    color: rgb(201, 20, 80);
+}
+
+/* Main heading */
+
+.bring-section h3 {
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 3.5rem;
+    color: rgb(201, 20, 80);
+    margin: 1rem 0;
+}
+
+/* Description */
+
+.bring-description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+    color: rgb(75, 64, 61);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    line-height: 1.8;
+}
+
+/* Grid */
+
+.bring-items {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Individual items */
+
+.bring-item {
+    background-color: rgb(255, 250, 242);
+    border-radius: 16px;
+    padding: 2.5rem 1.5rem;
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.bring-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(80, 50, 50, 0.12);
+}
+
+/* Icons */
+
+.bring-icon {
+    font-size: 3rem;
+    color: rgb(201, 20, 80);
+    margin-bottom: 1rem;
+}
+
+/* Item text */
+
+.bring-item p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgb(75, 64, 61);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Footer */
+
+.bring-footer {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    /* font-style: italic; */
+    color: rgb(201, 20, 80);
+    margin: 3rem 0 0;
+}
+
+/* 
+===========================================================
+   FREQUENTLY ASKED QUESTIONS
+=========================================================== 
+*/
+
+.faq-section {
+    background-color: rgb(201, 20, 80);
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+/* Intro */
+
+.faq-intro {
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 1.4rem;
+    /* font-style: italic; */
+    color: rgb(255, 250, 242);
+}
+
+/* Heading */
+
+.faq-section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 3.5rem;
+    color: white;
+    margin: 1rem 0;
+}
+
+/* Description */
+
+.faq-description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+    color: rgb(255, 250, 242);
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+/* FAQ container */
+
+.faq-container {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Individual FAQ cards */
+
+.faq-item {
+    background-color: rgb(255, 250, 242);
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: box-shadow 0.3s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 5px 15px rgba(50, 0, 20, 0.15);
+}
+
+/* Clickable questions */
+
+.faq-item summary {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: rgb(75, 64, 61);
+    padding: 1.5rem 2rem;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Remove default browser arrow */
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Custom plus icon */
+
+.faq-item summary::after {
+    content: "+";
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: rgb(201, 20, 80);
+    transition: transform 0.3s ease;
+}
+
+/* Change plus to minus when open */
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+/* Question styling when open */
+
+.faq-item[open] summary {
+    color: rgb(201, 20, 80);
+}
+
+/* Answers */
+
+.faq-answer {
+    padding: 0 2rem 1.5rem;
+    border-top: 1px solid rgba(201, 20, 80, 0.15);
+}
+
+.faq-answer p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.95rem;
+    color: rgb(75, 64, 61);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Footer */
+
+.faq-footer {
+    font-family: "Playfair Display", serif;
+    font-size: 1.4rem;
+    /* font-style: italic; */
+    color: rgb(255, 250, 242);
+    margin-top: 3rem;
+}
+
+/* Keyboard accessibility */
+
+.faq-item summary:focus-visible {
+    outline: 3px solid rgb(255, 250, 242);
+    outline-offset: -4px;
+    border-radius: 10px;
+}
+
+/*
+=============================================================================
+ONLINE CLASSES 
+=============================================================================
+*/
+
+.online-main-left{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    margin-left: 2.5rem;
+    /* The element must have a transparent background color */
+    background-color: rgba(255, 255, 255, 0.3); 
+  
+    /* Apply the blur effect to the background area */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+    /* Optional styling */
+    padding: 3rem;
+    border-radius: 8px;
+
+}
+.online-main-left h1{
+    color: rgb(201,20,80);
+    font-size: 5rem;
+    margin-top: 1.8rem;
+    text-align: center;
+}
+.online-main-left p{
+    font-size: 1.5rem;
+    text-align: center;
+}
+#online-mainFirst{
+    margin-top: 3rem;
+    margin-bottom: 0;
+    font-family:  "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    color: rgba(0, 0, 0, 0.477)
+}
+
+.online-main-right{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.online-main-right h2{
+    display: flex;
+    flex-direction: column;
+    /* The element must have a transparent background color */
+    background-color: rgba(255, 255, 255, 0.3); 
+  
+    /* Apply the blur effect to the background area */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+    /* Optional styling */
+    padding: 3rem;
+    border-radius: 8px;
+
+}
+.online-main-right h2{
+    font-size: 5rem;
+    text-align: center;
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    color: rgba(0, 0, 0, 0.577);
+}
+
+/*
+=============================================================================
+TERMS AND CONDITIONS STYLING
+=============================================================================
+*/
+.rules-main-left{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    margin-left: 2.5rem;
+    /* The element must have a transparent background color */
+    background-color: rgba(255, 255, 255, 0.3); 
+  
+    /* Apply the blur effect to the background area */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+    /* Optional styling */
+    padding: 3rem;
+    border-radius: 8px;
+
+}
+.rules-main-left h1{
+    color: rgb(201,20,80);
+    font-size: 5rem;
+    margin-top: 1.8rem;
+    text-align: center;
+}
+.rules-main-left p{
+    font-size: 1.5rem;
+    text-align: center;
+}
+#rules-mainFirst{
+    margin-top: 3rem;
+    margin-bottom: 0;
+    font-family:  "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    color: rgba(0, 0, 0, 0.477)
+}
+
+.online-main-right{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.rules-main-right h2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* The element must have a transparent background color */
+    background-color: rgba(255, 255, 255, 0.3); 
+  
+    /* Apply the blur effect to the background area */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+    /* Optional styling */
+    padding: 3rem;
+    border-radius: 8px;
+
+}
+.rules-main-right h2{
+    font-size: 5rem;
+    text-align: center;
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    color: rgba(0, 0, 0, 0.577);
+}
+
+/* 
+=================================================================================
+FOOTER - INDEX
+=================================================================================
+*/
+footer{
+    background-color: rgb(255,250,242);
+    padding-top: 1rem;
+    color:  rgb(201, 20, 80);
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    /* border-top: 1.5px solid rgba(255, 255, 255, 0.514); */
+}
+.nav a{
+    color: black;
+}
+a:hover{
+    color: rgb(201,20,80);
+}
+
+
+/* 
+
+=================================================================================
+PAGE 2 - CLASES EN LINEA (ONLINE CLASSES)
+=================================================================================
+*/
+.online-h3{
+    background-color: #C91450;
+    color: white;
+}
+.online-h3 h3{
+    font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    padding: 1rem;
+    margin: 0;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* 
+=================================================================================
+PAGE 3 - TERMINOS Y CONDICIONES (RULES)
+=================================================================================
+*/
+.reglas{
+    background:rgb(226, 197, 191);
+    padding: 1rem;
+}
+.reglas h2{
+    text-align: center;
+    font-size: 2.5rem;
+    padding-top: 1rem;
+}
+.reglas section{
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color:  rgb(255,250,242);
+    border-radius: 0.2rem;
+}
+.reglas p{
+    font-size: 1.2rem;
+    padding: 1rem;
+}
+/* 1) START HERE FOR MENU DROP DOWNhttps://freefrontend.com/css-dropdown-menus/ */
+/* 2) ADD STRIPE FUNCTIONALITY */
+
+
+
+
+/* 3) ADD MEDIA QUIERES TO EVERYTHINGGGGG */
+/* TABLET */
+@media screen and (max-width: 1024px) {
+
+    main {
+        gap: 3%;
+        padding: 2rem;
+    }
+
+    .main-left {
+        width: 55%;
+        margin-left: 0;
+        padding: 2rem;
+    }
+
+    .main-left h1 {
+        font-size: 4rem;
+    }
+
+    .main-left p {
+        font-size: 1.3rem;
+    }
+
+}
+
+/* MOBILE */
+@media screen and (max-width: 767px) {
+
+    main {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 450px;
+        padding: 2rem 1rem;
+        gap: 1rem;
+    }
+
+    .main-left {
+        width: 100%;
+        margin: 0;
+        padding: 1.5rem;
+    }
+
+    .main-left h1 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+        margin-top: 1rem;
+    }
+
+    .main-left p {
+        font-size: 1.1rem;
+    }
+
+    #mainFirst {
+        font-size: 1.3rem;
+        margin-top: 1rem;
+    }
+
+}
+@media screen and (max-width: 1024px) {
+
+    .whoContainer {
+        gap: 1.5rem;
+    }
+
+    .whoLeft {
+        width: 50%;
+        padding-left: 1rem;
+    }
+
+    .whoRight {
+        width: 50%;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .whoContainer {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .whoLeft {
+        width: 100%;
+        margin: 0;
+        padding: 1.5rem;
+    }
+
+    .whoContainer h2 {
+        padding: 1rem 0;
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    .whoLeft p {
+        padding-left: 0;
+        font-size: 1rem;
+    }
+
+    .whoRight {
+        width: 100%;
+        height: 350px;
+    }
+
+    .whoRight img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+@media (max-width: 768px) {
+  .classes {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .featured {
+    transform: none;
+  }
+
+  .featured:hover {
+    transform: translateY(-8px);
+  }
+
+  .class-description {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+
+    .testimonials {
+        padding: 3rem 1rem;
+    }
+
+    .testimonials h1 {
+        font-size: 2.5rem;
+    }
+
+    .carousel blockquote {
+        padding: 3rem 1.5rem;
+    }
+
+    .carousel blockquote p {
+        font-size: 1rem;
+    }
+
+    .carousel blockquote::before {
+        left: 1rem;
+    }
+}
+@media screen and (max-width: 1024px) {
+
+    .classes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .featured {
+        transform: none;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .classes-section {
+        padding: 2rem 1rem;
+    }
+
+    .section-intro {
+        font-size: 2rem;
+        margin: 1rem 0 2rem;
+    }
+
+    .classes {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .class-card {
+        padding: 2rem 1.5rem;
+    }
+
+}
+@media (max-width: 768px) {
+    .bring-items {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .bring-section h3 {
+        font-size: 2.7rem;
+    }
+
+    .bring-item {
+        padding: 2rem 1rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    .bring-section {
+        padding: 3rem 1rem;
+    }
+
+    .bring-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .bring-item {
+        padding: 1.5rem 0.75rem;
+        min-height: 150px;
+    }
+
+    .bring-item p {
+        font-size: 0.9rem;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .faq-section {
+        padding: 3.5rem 1.2rem;
+    }
+
+    .faq-section h2 {
+        font-size: 2.5rem;
+    }
+
+    .faq-item summary {
+        font-size: 0.95rem;
+        padding: 1.3rem 1.2rem;
+    }
+
+    .faq-answer {
+        padding: 0 1.2rem 1.3rem;
+    }
+
+    .faq-answer p {
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    .faq-section {
+        padding: 3rem 1rem;
+    }
+
+    .faq-section h2 {
+        font-size: 2rem;
+    }
+
+    .faq-description {
+        font-size: 0.95rem;
+    }
+
+    .faq-item summary {
+        gap: 0.75rem;
+        padding: 1rem;
+    }
+
+}
+@media screen and (max-width: 767px) {
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem 1rem;
+    }
+
+    .footer .nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        padding: 0;
+    }
+
+    .footer .nav li {
+        padding: 0.25rem;
+    }
+
+}
